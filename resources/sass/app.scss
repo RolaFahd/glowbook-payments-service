@@ -1,0 +1,324 @@
+// GlowBook Fonts
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+
+// GlowBook Colors
+$primary: #631F1B;
+$secondary: #C5B8AE;
+$success: #626B48;
+$danger: #A63D40;
+$body-bg: #F9F7F4;
+$body-color: #252525;
+$font-family-sans-serif: 'Inter', sans-serif;
+
+$border-radius: 0.5rem;
+$card-bg: #FFFFFF;
+$card-border-color: #E8E0DA;
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Design System
+:root {
+    --glow-primary: #631F1B;
+    --glow-accent: #626B48;
+    --glow-secondary: #C5B8AE;
+    --glow-background: #F9F7F4;
+    --glow-text: #252525;
+}
+
+body {
+    background: var(--glow-background);
+    color: var(--glow-text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    color: var(--glow-primary);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E8E0DA;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--glow-primary) !important;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: var(--glow-text);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--glow-primary);
+}
+
+.card {
+    background: #FFFFFF;
+    border: 1px solid #E8E0DA;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(99, 31, 27, 0.04);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-header {
+    background: #FFFFFF;
+    color: var(--glow-primary);
+    font-weight: 600;
+    border-bottom: 1px solid #E8E0DA;
+}
+
+.btn {
+    border-radius: 7px;
+    padding: 10px 20px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.btn-secondary {
+    color: #252525;
+}
+
+.btn-primary:hover {
+    background-color: #481613;
+    border-color: #481613;
+}
+
+.form-control,
+.form-select {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D0C9;
+    border-radius: 7px;
+    padding: 11px 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--glow-primary);
+    box-shadow: 0 0 0 3px rgba(99, 31, 27, 0.08);
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.table th {
+    background-color: #F9F7F4;
+    color: var(--glow-primary);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 14px;
+}
+
+.table td {
+    padding: 14px;
+    font-size: 13px;
+}
+
+.badge {
+    font-weight: 500;
+    padding: 6px 10px;
+}
+
+.footer {
+    background: #631F1B;
+    color: #FFFFFF;
+    padding: 35px 0;
+}
+
+.footer-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.footer p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+[dir="rtl"] {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4,
+[dir="rtl"] h5 {
+    font-family: 'Noto Naskh Arabic', serif;
+}
+// Home Page
+.hero-section {
+    background: #EFE7E0;
+    border-radius: 20px;
+    padding: 80px 45px;
+}
+
+.hero-section h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+}
+
+.hero-section p {
+    color: #625952;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.hero-label {
+    color: #626B48;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero-visual {
+    min-height: 340px;
+    background: #631F1B;
+    color: #FFFFFF;
+    border-radius: 180px 180px 15px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    text-align: center;
+}
+
+.hero-visual h2 {
+    color: #FFFFFF;
+    font-size: 3rem;
+}
+
+.hero-visual p {
+    color: #E8DCD5;
+}
+
+.service-card {
+    text-align: center;
+    padding: 35px 20px;
+    transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-number {
+    font-family: 'Cormorant Garamond', serif;
+    color: #626B48;
+    font-size: 2rem;
+}
+
+// Authentication Pages
+.auth-wrapper {
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.auth-card {
+    overflow: hidden;
+}
+
+.auth-visual {
+    background: #631F1B;
+    color: #FFFFFF;
+    min-height: 500px;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-visual h2 {
+    color: #FFFFFF;
+    font-size: 3rem;
+}
+
+.auth-visual p {
+    color: #E8DCD5;
+    line-height: 1.8;
+}
+
+.auth-form {
+    padding: 45px;
+}
+
+.auth-form h1 {
+    font-size: 2.5rem;
+}
+
+@media (max-width: 767px) {
+    .hero-section {
+        padding: 35px 20px;
+    }
+
+    .auth-form {
+        padding: 25px;
+    }
+
+    .auth-visual {
+        min-height: 220px;
+        padding: 25px;
+    }
+}
+// Arabic RTL Support
+[dir="rtl"] {
+    text-align: right;
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+[dir="rtl"] .me-auto {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+[dir="rtl"] .ms-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+
+[dir="rtl"] .table {
+    text-align: right;
+}
+
+[dir="rtl"] .navbar-brand {
+    margin-left: 1rem;
+    margin-right: 0;
+}
+
+[dir="rtl"] input[type="email"] {
+    direction: ltr;
+    text-align: left;
+}
