@@ -15,3 +15,6 @@ Route::get('/language/{locale}', function (string $locale) {
 
     return redirect()->back();
 })->name('language.switch');
+Route::get('/checkout', function () {
+    return view('payments.checkout');
+});
